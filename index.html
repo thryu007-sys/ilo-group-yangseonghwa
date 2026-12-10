@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>위반건축물 양성화 사전 상담 | 일오그룹건축사사무소</title>
+  <meta name="description" content="2026년 12월 17일 시행 특정건축물 정리에 관한 특별조치법(법률 제21820호) 위반·불법건축물 양성화 전문. 건축물의 가치를 안전하게 지키는 일오그룹건축사사무소(임건우 건축사) 무료 사전상담." />
+  <meta property="og:title" content="위반건축물 양성화 사전 상담 | 일오그룹건축사사무소" />
+  <meta property="og:description" content="2026.12.17~2028.06.16 한시 시행. 30초 대상 여부 자가진단부터 현장조사·설계도서·사용승인까지 원스톱 안내." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --navy-950: #0B1320;
+      --navy-900: #111D30;
+      --navy-800: #1B2B44;
+      --gold-500: #C59B43;
+      --gold-400: #DDB765;
+      --gold-100: #F7EFE0;
+      --stone-50: #F8F6F1;
+      --stone-100: #EFECE4;
+      --stone-200: #DFD9CC;
+      --white: #FFFFFF;
+      --ink-900: #141923;
+      --ink-600: #4B5565;
+      --ink-400: #7B8494;
+      --ok: #157A54;
+      --warn: #B76E15;
+      --danger: #B43232;
+      --radius: 16px;
+      --shadow-sm: 0 6px 20px rgba(11, 19, 32, 0.05);
+      --shadow-md: 0 18px 46px rgba(11, 19, 32, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-900);
+      background: var(--white);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      width: min(1080px, 91%);
+      margin: 0 auto;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy-950);
+      color: var(--white);
+      padding: 10px 16px;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 12px; top: 12px; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 19, 32, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--white);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1.5px solid var(--gold-500);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      color: var(--gold-400);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .nav-links a:hover { color: var(--gold-400); }
+    .nav-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--gold-500);
+      color: var(--navy-950);
+      font-weight: 800;
+      font-size: 0.88rem;
+      transition: background 0.18s ease, transform 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-call:hover { background: var(--gold-400); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(92deg, rgba(9, 15, 26, 0.95) 0%, rgba(11, 19, 32, 0.84) 48%, rgba(11, 19, 32, 0.44) 100%),
+        url("assets/hero-arch-bg.jpg") center right / cover no-repeat;
+      color: var(--white);
+      padding: 96px 0 88px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(11, 19, 32, 0.25) 0%, rgba(11, 19, 32, 0.55) 100%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .law-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(197, 155, 67, 0.14);
+      border: 1px solid rgba(197, 155, 67, 0.42);
+      color: var(--gold-400);
+      font-size: 0.83rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.1vw, 3.15rem);
+      line-height: 1.24;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+    .hero h1 .accent { color: var(--gold-400); }
+    .hero-sub {
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 560px;
+      margin-bottom: 32px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 38px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold { background: var(--gold-500); color: var(--navy-950); }
+    .btn-gold:hover { background: var(--gold-400); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: var(--white);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+    .btn-navy { background: var(--navy-900); color: var(--white); }
+    .btn-navy:hover { background: var(--navy-800); }
+    .btn-outline-dark {
+      background: var(--white);
+      border-color: var(--stone-200);
+      color: var(--ink-900);
+    }
+    .btn-outline-dark:hover { border-color: var(--navy-900); }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .metric strong {
+      display: block;
+      font-size: 1.08rem;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+    .metric span { font-size: 0.83rem; color: rgba(255, 255, 255, 0.65); }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 28px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-card-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--gold-400);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .fact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .fact-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 0.92rem;
+    }
+    .fact-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .fact-key { color: rgba(255, 255, 255, 0.65); flex-shrink: 0; }
+    .fact-val { color: var(--white); font-weight: 700; text-align: right; }
+
+    /* Sections */
+    section { padding: 84px 0; }
+    .bg-stone { background: var(--stone-50); }
+    .bg-navy { background: var(--navy-950); color: var(--white); }
+
+    .sec-head { margin-bottom: 44px; max-width: 680px; }
+    .sec-kicker {
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-500);
+      margin-bottom: 10px;
+    }
+    .sec-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .sec-head p { color: var(--ink-600); font-size: 1rem; }
+    .bg-navy .sec-head p { color: rgba(255, 255, 255, 0.72); }
+
+    /* Target Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      padding: 24px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      background: var(--gold-100);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+      line-height: 1.32;
+    }
+    .card .spec-big {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--gold-500);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .card p { font-size: 0.86rem; color: var(--ink-600); line-height: 1.55; }
+
+    /* Required Conditions Box */
+    .req-box {
+      margin-top: 24px;
+      background: var(--stone-50);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      padding: 26px 26px 24px;
+    }
+    .req-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .req-head h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+    .req-head span {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-500);
+    }
+    .req-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px 18px;
+    }
+    .req-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.91rem;
+    }
+    .req-check {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .req-item strong { display: block; color: var(--ink-900); font-size: 0.94rem; margin-bottom: 2px; }
+    .req-item span { font-size: 0.84rem; color: var(--ink-600); }
+
+    .notice-banner {
+      margin-top: 20px;
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .notice-banner strong { display: block; font-size: 1.04rem; margin-bottom: 4px; color: var(--gold-400); }
+    .notice-banner p { font-size: 0.91rem; color: rgba(255, 255, 255, 0.78); }
+
+    .exclude-box {
+      margin-top: 16px;
+      background: #FFF9F8;
+      border: 1px solid #F0D4D0;
+      border-left: 4px solid var(--danger);
+      border-radius: 12px;
+      padding: 20px 22px;
+      font-size: 0.9rem;
+      color: var(--ink-600);
+    }
+    .exclude-box strong { color: var(--danger); display: block; margin-bottom: 8px; font-size: 0.96rem; }
+    .exclude-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px 16px;
+      font-size: 0.86rem;
+      color: var(--ink-900);
+    }
+    .exclude-list li::before { content: "✕ "; color: var(--danger); font-weight: 900; }
+
+    /* Visual Case Gallery */
+    .case-gallery-head {
+      margin-top: 48px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .case-gallery-head h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .case-gallery-head span {
+      font-size: 0.85rem;
+      color: var(--ink-400);
+    }
+    .case-card {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .case-img-box {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--stone-100);
+    }
+    .case-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .case-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(11, 19, 32, 0.84);
+      color: var(--gold-400);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .case-body {
+      padding: 20px 20px 22px;
+    }
+    .case-body h4 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--ink-900);
+    }
+    .case-body p {
+      font-size: 0.88rem;
+      color: var(--ink-600);
+    }
+
+    /* Diagnostic Widget */
+    .diag-wrap {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: 22px;
+      padding: 36px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px;
+      align-items: start;
+    }
+    .field { margin-bottom: 18px; }
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink-900);
+    }
+    .field select, .field input, .field textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 11px;
+      border: 1.5px solid var(--stone-200);
+      background: var(--white);
+      font-size: 0.95rem;
+      color: var(--ink-900);
+      transition: border-color 0.15s ease;
+    }
+    .field select:focus, .field input:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--navy-900);
+    }
+    .diag-result {
+      background: var(--stone-50);
+      border: 1px solid var(--stone-200);
+      border-radius: 16px;
+      padding: 26px;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .res-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      background: var(--gold-100);
+      color: var(--navy-900);
+    }
+    .res-badge.ok { background: #E3F5ED; color: var(--ok); }
+    .res-badge.warn { background: #FDF1DF; color: var(--warn); }
+    .res-badge.danger { background: #FBE9E9; color: var(--danger); }
+    .diag-result h3 { font-size: 1.25rem; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .diag-result p { font-size: 0.93rem; color: var(--ink-600); margin-bottom: 18px; }
+    .res-note { font-size: 0.8rem; color: var(--ink-400); margin-top: 12px; }
+
+    /* Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .step {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      padding: 22px 18px;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+    .step-no {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--gold-500);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .step h3 { font-size: 1.02rem; font-weight: 800; margin-bottom: 8px; }
+    .step p { font-size: 0.86rem; color: var(--ink-600); line-height: 1.55; }
+
+    /* Documents & Architect Role */
+    .docs-grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .doc-card {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .doc-card.role-card {
+      background: var(--stone-50);
+      border-color: var(--stone-200);
+    }
+    .doc-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .doc-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+    }
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.91rem;
+      color: var(--ink-900);
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      line-height: 1.5;
+    }
+    .check-list li::before {
+      content: "✓";
+      color: var(--gold-500);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .check-list small {
+      color: var(--ink-600);
+      font-size: 0.84rem;
+    }
+
+    .prep-box {
+      margin-top: 20px;
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 26px 26px 24px;
+    }
+    .prep-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .prep-head h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--gold-400);
+    }
+    .prep-head span {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+    .prep-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .prep-item {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 16px 16px;
+    }
+    .prep-item strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--white);
+      margin-bottom: 5px;
+    }
+    .prep-item p {
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.74);
+      line-height: 1.5;
+    }
+
+    /* Pricing */
+    .cost-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+    }
+    .cost-main {
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 34px 30px;
+    }
+    .cost-main .tag {
+      display: inline-block;
+      background: rgba(197, 155, 67, 0.18);
+      color: var(--gold-400);
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .cost-price {
+      font-size: clamp(1.85rem, 3.4vw, 2.5rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--gold-400);
+      margin-bottom: 10px;
+    }
+    .cost-list {
+      list-style: none;
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.94rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+    .cost-list li::before { content: "✓"; color: var(--gold-400); font-weight: 900; margin-right: 10px; }
+
+    .cost-sub-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cost-sub {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .cost-sub h3 { font-size: 1.06rem; margin-bottom: 8px; }
+    .cost-sub p { font-size: 0.91rem; color: var(--ink-600); }
+
+    /* About Firm */
+    .firm-box {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .firm-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0 26px;
+    }
+    .firm-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+    .channel-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .channel-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 22px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .channel-link:hover {
+      background: rgba(197, 155, 67, 0.14);
+      border-color: var(--gold-500);
+    }
+    .channel-link strong { display: block; font-size: 1rem; color: var(--white); }
+    .channel-link span { font-size: 0.85rem; color: rgba(255, 255, 255, 0.68); }
+    .arrow { color: var(--gold-400); font-weight: 800; font-size: 1.1rem; }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-900);
+      cursor: pointer;
+    }
+    .faq-q:hover { background: var(--stone-50); }
+    .faq-icon {
+      color: var(--gold-500);
+      font-size: 1.25rem;
+      font-weight: 800;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 24px 22px;
+      color: var(--ink-600);
+      font-size: 0.94rem;
+      border-top: 1px solid var(--stone-100);
+      padding-top: 16px;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Consultation Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .contact-info {
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .contact-info h3 { font-size: 1.3rem; margin-bottom: 12px; }
+    .contact-info p { color: rgba(255, 255, 255, 0.74); font-size: 0.93rem; margin-bottom: 24px; }
+    .direct-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .direct-row {
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .direct-row small { display: block; font-size: 0.78rem; color: var(--gold-400); font-weight: 700; margin-bottom: 2px; }
+    .direct-row strong { font-size: 1.12rem; letter-spacing: 0.01em; }
+
+    .contact-form {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .copy-feedback {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ok);
+      min-height: 22px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-950);
+      color: rgba(255, 255, 255, 0.65);
+      padding: 44px 0 92px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .footer-brand { color: var(--white); font-weight: 800; font-size: 1rem; margin-bottom: 6px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    .footer-links a:hover { color: var(--gold-400); }
+
+    /* Mobile Fixed Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      background: rgba(11, 19, 32, 0.97);
+      border-top: 1px solid rgba(197, 155, 67, 0.35);
+      padding: 10px 14px;
+      gap: 8px;
+    }
+    .mobile-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 12px 8px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+    .mb-call { background: var(--gold-500); color: var(--navy-950); }
+    .mb-cell { background: rgba(255, 255, 255, 0.12); color: var(--white); }
+
+    @media (max-width: 920px) {
+      .hero-inner, .grid-3, .grid-5, .req-grid, .exclude-list, .diag-wrap, .process-grid, .docs-grid, .prep-grid, .cost-grid, .firm-box, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links { display: none; }
+      .notice-banner { grid-template-columns: 1fr; }
+      .hero { padding: 58px 0 54px; }
+      section { padding: 60px 0; }
+      .diag-wrap, .contact-form, .contact-info { padding: 24px 20px; }
+      .form-actions { grid-template-columns: 1fr; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo">
+        <span class="logo-mark">15</span>
+        <span>일오그룹건축사사무소</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#target">대상 확인</a>
+        <a href="#diagnosis">자가진단</a>
+        <a href="#process">진행 절차</a>
+        <a href="#cost">비용 안내</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#consult">무료 상담</a>
+      </nav>
+      <a href="tel:031-384-8889" class="nav-call">전화 상담 031-384-8889</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="law-pill">특정건축물 정리에 관한 특별조치법(법률 제21820호) · 2026.12.17 시행</div>
+          <h1><span class="accent">30년 경력, 4인의 건축사</span>가<br />위반건축물 양성화를<br /><span class="accent">신속 · 정확</span>하게 해결합니다.</h1>
+          <p class="hero-sub">
+            일오그룹건축사사무소는 <strong>30년 경력의 4인의 건축사</strong>가 함께합니다.
+            과거 불법건축물 양성화의 수많은 실무 경험과 다양한 건축 인허가 노하우를 바탕으로,
+            사전 법규 검토부터 현장조사·설계도서 작성·지자체 심의·사용승인까지 한 번에 책임지고 완수합니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#diagnosis" class="btn btn-gold">30초 양성화 대상 자가진단 ↓</a>
+            <a href="#consult" class="btn btn-ghost">건축사 무료 사전 상담 신청 →</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>30년 경력 · 4인 건축사</strong>
+              <span>다수 전문가의 정밀 협업 검토</span>
+            </div>
+            <div class="metric">
+              <strong>수많은 양성화 실무 노하우</strong>
+              <span>다양한 건축 인허가 경험 보유</span>
+            </div>
+            <div class="metric">
+              <strong>신속 · 정확한 원스톱 처리</strong>
+              <span>2026.12.17 시행 · 18개월 한시</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="특별조치법 핵심 요약">
+          <div class="hero-card-title">2026 특별조치법 핵심 요약</div>
+          <ul class="fact-list">
+            <li>
+              <span class="fact-key">근거 법령</span>
+              <span class="fact-val">법률 제21820호 (2026.06.16 공포)</span>
+            </li>
+            <li>
+              <span class="fact-key">신청 기간</span>
+              <span class="fact-val">2026.12.17 ~ 2028.06.16 (18개월)</span>
+            </li>
+            <li>
+              <span class="fact-key">완공 기준</span>
+              <span class="fact-val">2023.12.31 당시 사실상 완공</span>
+            </li>
+            <li>
+              <span class="fact-key">적용 용도</span>
+              <span class="fact-val">연면적 50% 이상 주거용 건축물</span>
+            </li>
+            <li>
+              <span class="fact-key">설계·조사비</span>
+              <span class="fact-val">200만 원 ~ 300만 원 (규모별 협의)</span>
+            </li>
+            <li>
+              <span class="fact-key">직통 상담</span>
+              <span class="fact-val">031-384-8889 / 010-8190-5789</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Target Buildings -->
+    <section id="target">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">ELIGIBLE BUILDINGS</div>
+          <h2>양성화 대상 건물, 먼저 확인해 보세요.</h2>
+          <p>
+            2023년 12월 31일 당시 사실상 완공되어 전체 연면적의 50% 이상을 주거용으로 사용 중인
+            소규모 주거용 특정건축물이 주요 적용 대상입니다.
+          </p>
+        </div>
+
+        <div class="grid-5">
+          <article class="card">
+            <span class="card-badge">대상 01</span>
+            <h3>다세대주택</h3>
+            <div class="spec-big">세대당 전용 85㎡ 이하</div>
+            <p>증축·대수선 등 미사용승인 부분을 포함하여 세대당 전용면적 85㎡ 이하인 세대가 적용 대상입니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">대상 02</span>
+            <h3>단독주택</h3>
+            <div class="spec-big">연면적 165㎡ 이하</div>
+            <p>다가구주택을 제외한 일반 단독주택은 위반 증축 부분을 포함한 전체 연면적 165㎡ 이하가 대상입니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">대상 03 · 조례 특례</span>
+            <h3>단독주택 (조례)</h3>
+            <div class="spec-big">165㎡ 초과 ~ 330㎡ 이하</div>
+            <p>연면적 165㎡를 초과하더라도 관할 지자체 조례로 정하는 경우 330㎡ 이하까지 양성화 검토가 가능합니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">대상 04</span>
+            <h3>다가구주택</h3>
+            <div class="spec-big">연면적 660㎡ 이하</div>
+            <p>무단 증축·가구 수 분할·대수선 등이 있는 다가구주택도 연면적 660㎡ 이하 기준 충족 시 대상입니다.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-badge">대상 05 · 용도변경</span>
+            <h3>근생 → 주택 사용</h3>
+            <div class="spec-big">2023.12.31 이전 사용</div>
+            <p>근린생활시설로 허가받고 2023년 12월 31일 이전부터 사실상 주택으로 사용해 온 건축물도 포함됩니다.</p>
+          </article>
+        </div>
+
+        <div class="req-box">
+          <div class="req-head">
+            <h3>양성화 기본 필수 요건 4가지</h3>
+            <span>2026.12.17 ~ 2028.06.16 (18개월 한시 시행)</span>
+          </div>
+          <div class="req-grid">
+            <div class="req-item">
+              <span class="req-check">✓</span>
+              <div>
+                <strong>2023년 12월 31일 당시 사실상 완공된 건축물</strong>
+                <span>기준일 이전 완공 사실을 항공사진·계약서·공사자료 등으로 확인합니다.</span>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-check">✓</span>
+              <div>
+                <strong>건축물 연면적의 50% 이상이 주거용일 것</strong>
+                <span>주거용 특정건축물 요건으로, 근생 복합 건물도 주거 비율을 정밀 산정합니다.</span>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-check">✓</span>
+              <div>
+                <strong>자기 소유 대지 또는 사용 승낙을 받은 대지에 건축</strong>
+                <span>국·공유지를 포함하여 적법한 대지 사용 권원이 확보되어야 합니다.</span>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-check">✓</span>
+              <div>
+                <strong>건축법 주요 기준 충족 (도로 최소 너비 3m 완화)</strong>
+                <span>구조안전·위생·방화 등 필수 안전 기준을 충족해야 하며 도로 폭 기준이 완화됩니다.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="notice-banner">
+          <div>
+            <strong>건축물대장에 '위반건축물' 표시가 없어도 점검이 필요합니다.</strong>
+            <p>현재 대장상 위반 표기가 없더라도 실제 현황과 허가 도면이 다르다면 향후 매매·임대·대출 시 제약을 받을 수 있습니다. 18개월 한시 골든타임 내 정리 가능 여부를 미리 확인하세요.</p>
+          </div>
+          <a href="#consult" class="btn btn-gold">내 건물 사전 확인 신청</a>
+        </div>
+
+        <div class="exclude-box">
+          <strong>적용 제외 대상 (꼭 확인하세요!)</strong>
+          <ul class="exclude-list">
+            <li>도시·군계획시설 부지 / 개발제한구역 (지정 전 건축 등 제외)</li>
+            <li>군사기지 및 군사시설 보호구역 / 접도구역 (도로법)</li>
+            <li>도시개발구역 및 정비구역 / 보전산지 (산지관리법) 등</li>
+          </ul>
+        </div>
+
+        <div class="case-gallery-head">
+          <div>
+            <h3>이런 위반 유형, 우리 건물도 해당되나요?</h3>
+          </div>
+          <span>※ 건축주 이해를 돕기 위한 대표 위반 유형 예시 이미지입니다</span>
+        </div>
+
+        <div class="grid-3">
+          <article class="case-card">
+            <div class="case-img-box">
+              <span class="case-tag">대표 유형 01 · 증축</span>
+              <img src="assets/case-balcony.jpg" alt="다세대주택 상층부 발코니·베란다 새시 증축 예시" />
+            </div>
+            <div class="case-body">
+              <h4>발코니 · 베란다 무단 확장</h4>
+              <p>기존 다세대·다가구주택 상층부 베란다에 새시·지붕을 설치해 주거 면적을 확장한 대표적 위반 유형입니다.</p>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-img-box">
+              <span class="case-tag">대표 유형 02 · 옥탑</span>
+              <img src="assets/case-rooftop.jpg" alt="다가구주택 옥상층 패널 옥탑방 증축 예시" />
+            </div>
+            <div class="case-body">
+              <h4>옥탑방 · 지붕층 패널 증축</h4>
+              <p>옥상 테라스나 다락 공간을 패널 구조 등으로 무단 증축해 주거·창고로 사용하는 경우 양성화 검토 대상입니다.</p>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-img-box">
+              <span class="case-tag">대표 유형 03 · 용도변경</span>
+              <img src="assets/case-geunsaeng.jpg" alt="근린생활시설 주거 용도변경 근생빌라 예시" />
+            </div>
+            <div class="case-body">
+              <h4>근린생활시설 주거 사용 (근생빌라)</h4>
+              <p>근린생활시설로 허가받았으나 2023.12.31 이전부터 사실상 주택으로 사용해 온 세대도 기준 충족 시 정리 가능합니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 3-Item Self-Diagnosis -->
+    <section id="diagnosis" class="bg-stone">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">QUICK SELF-CHECK</div>
+          <h2>세 가지 항목으로 30초 대상 기준 확인</h2>
+          <p>소유하신 건축물의 기본 조건을 선택하시면 특별조치법 해당 가능성을 바로 확인하실 수 있습니다.</p>
+        </div>
+
+        <div class="diag-wrap">
+          <div>
+            <div class="field">
+              <label for="diagType">1. 건축물 유형을 선택해 주세요</label>
+              <select id="diagType">
+                <option value="dasedae">다세대주택 / 근생빌라 (세대당 전용 85㎡ 이하)</option>
+                <option value="dandok">단독주택 (연면적 165㎡ 이하 / 조례 시 330㎡ 이하)</option>
+                <option value="dagagu">다가구주택 (연면적 660㎡ 이하)</option>
+                <option value="over">위 면적 기준을 초과하거나 상가주택·기타</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="diagDate">2. 위반 부분의 사실상 완공 시점은 언제인가요?</label>
+              <select id="diagDate">
+                <option value="before2023">2023년 12월 31일 이전 완공</option>
+                <option value="unsure">정확한 시점을 잘 모르겠음 (항공사진 확인 필요)</option>
+                <option value="after2024">2024년 1월 1일 이후 신축·증축</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="diagRatio">3. 전체 연면적 중 주거용 사용 비율이 50% 이상인가요?</label>
+              <select id="diagRatio">
+                <option value="over50">예, 주거용 비율이 50% 이상입니다</option>
+                <option value="unsure">정확한 비율 계산이 필요합니다</option>
+                <option value="under50">아니요, 상가·업무 등 비주거 비율이 더 큽니다</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-navy" style="width:100%;" onclick="runDiagnosis()">
+              사전 확인 결과 보기 →
+            </button>
+          </div>
+
+          <div class="diag-result" id="diagResultBox" aria-live="polite">
+            <div>
+              <span class="res-badge" id="resBadge">사전 진단 대기</span>
+              <h3 id="resTitle">왼쪽 3가지 항목을 선택해 주세요.</h3>
+              <p id="resDesc">
+                선택하신 조건을 바탕으로 2026년 특정건축물 특별조치법 기본 요건 충족 여부를 즉시 안내해 드립니다.
+                정확한 판정은 건물 지번과 현황 확인을 통해 임건우 건축사가 무료로 도와드립니다.
+              </p>
+            </div>
+            <div>
+              <a href="#consult" class="btn btn-gold" style="width:100%;" onclick="applyDiagToForm()">
+                이 조건으로 무료 정밀 검토 받기 →
+              </a>
+              <div class="res-note">※ 본 진단은 법령 일반 기준에 따른 간이 안내이며, 최종 가능 여부는 지자체 조례 및 현장조사 결과에 따릅니다.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 5-Step Process & Preparation -->
+    <section id="process">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">PROCESS &amp; DOCUMENTS</div>
+          <h2>신청 절차와 준비서류, 한눈에 확인하세요.</h2>
+          <p>위반건축물 양성화는 정해진 5단계 절차에 따라 진행됩니다. 일오그룹 4인의 건축사가 현장 실측부터 지자체 보완 대응·건축물대장 정리까지 끝까지 전담합니다.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step">
+            <div class="step-no">STEP 01</div>
+            <h3>사전상담 · 검토</h3>
+            <p>건축물 현황과 지번을 확인하고 특별조치법 양성화 가능 여부 및 법령을 무료 검토합니다.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">STEP 02</div>
+            <h3>현장조사 · 실측</h3>
+            <p>건축사가 직접 현장을 방문해 위반 부분을 확인하고 건축물 현황을 정밀 실측합니다.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">STEP 03</div>
+            <h3>도면 작성</h3>
+            <p>실측 결과를 바탕으로 건축물 현황도면 및 양성화 정리(변경) 도면을 작성합니다.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">STEP 04</div>
+            <h3>양성화 신청</h3>
+            <p>관할 지자체(구·군청)에 특별조치법에 따른 신청서류와 도면을 공식 접수합니다.</p>
+          </div>
+          <div class="step">
+            <div class="step-no">STEP 05</div>
+            <h3>심사 및 정리</h3>
+            <p>적법성 심사 및 지자체 보완 대응을 거쳐 건축물대장 정리(등재)를 완료합니다.</p>
+          </div>
+        </div>
+
+        <div class="docs-grid">
+          <div class="doc-card">
+            <h3><span class="doc-pill">서류</span> 주요 준비서류</h3>
+            <ul class="check-list">
+              <li><span><strong>양성화 신청서</strong> <small>(관할 지자체 양식)</small></span></li>
+              <li><span><strong>건축물대장</strong> <small>(일반·집합)</small></span></li>
+              <li><span><strong>건축물 현황도면</strong> <small>(배치도, 평면도 등)</small></span></li>
+              <li><span><strong>위반 부분을 확인할 수 있는 자료</strong> <small>(기존 도면, 증축 시점 자료, 사진 등)</small></span></li>
+              <li><span><strong>건축주 신분증, 토지·건물 등기부등본 등</strong></span></li>
+            </ul>
+          </div>
+
+          <div class="doc-card role-card">
+            <h3><span class="doc-pill">전담</span> 일오그룹 건축사의 역할</h3>
+            <ul class="check-list">
+              <li><span>양성화 가능 여부 및 관련 법령 정밀 검토</span></li>
+              <li><span>현장조사 및 정확한 건축물 현황 실측</span></li>
+              <li><span>현황도면·변경도면 등 인허가 도면 작성</span></li>
+              <li><span>신청서류 작성 및 지자체 행정절차 진행 지원</span></li>
+              <li><span>지자체 보완요구 대응 및 최종 건축물대장 정리까지 관리</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="prep-box">
+          <div class="prep-head">
+            <h3>건축주가 미리 준비하면 좋은 것</h3>
+            <span>신청 전, 꼼꼼한 준비가 성공적인 양성화의 시작입니다.</span>
+          </div>
+          <div class="prep-grid">
+            <div class="prep-item">
+              <strong>1. 기존 건축 관련 자료</strong>
+              <p>건축허가서, 준공도면, 과거 증축 관련 자료 등이 있다면 상담 시 함께 준비해 주세요.</p>
+            </div>
+            <div class="prep-item">
+              <strong>2. 증축 시점·공사 사실 확인 자료</strong>
+              <p>2023.12.31 이전 완공을 뒷받침할 수 있는 현장 사진, 임대차계약서, 공사내역 등을 모아두시면 유리합니다.</p>
+            </div>
+            <div class="prep-item">
+              <strong>3. 건축물대장과 실제 건물 차이 확인</strong>
+              <p>어느 층·어느 부분이 얼마나 증축 또는 용도변경되었는지 간단히 메모해 주시면 더욱 신속히 검토됩니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Cost Breakdown -->
+    <section id="cost" class="bg-stone">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">TRANSPARENT COST</div>
+          <h2>설계비와 법정 부담금, 투명하게 구분해 안내합니다.</h2>
+          <p>사전 검토 단계에서 건축사 용역비와 지자체 납부 비용을 나누어 설명해 불필요한 비용 혼선을 없앱니다.</p>
+        </div>
+
+        <div class="cost-grid">
+          <div class="cost-main">
+            <span class="tag">건축사사무소 용역 비용</span>
+            <h3 style="font-size:1.3rem;margin-bottom:8px;">기본설계 · 현장조사 비용</h3>
+            <div class="cost-price">200만 원 ~ 300만 원</div>
+            <p style="font-size:0.92rem;color:rgba(255,255,255,0.75);">
+              건축물의 연면적, 층수, 위반 유형 및 기존 도면 보유 여부에 따라 정확한 견적을 사전 안내해 드립니다.
+            </p>
+            <ul class="cost-list">
+              <li>지번별 특별법 적용 가능성 및 관련 법규 정밀 검토</li>
+              <li>건축사 현장 실측 조사 및 현황 도면·설계도서 작성</li>
+              <li>특정건축물 신고서류 구성 및 지방건축위원회 심의 대응</li>
+              <li>사용승인서 교부 및 건축물대장 정리 완료까지 밀착 관리</li>
+            </ul>
+          </div>
+
+          <div class="cost-sub-stack">
+            <div class="cost-sub">
+              <h3>과태료 · 미납 이행강제금 (관할 지자체 납부)</h3>
+              <p>
+                위반건축물 정리를 위해 지자체에 납부하는 법정 부담금입니다.
+                이미 이행강제금을 납부한 이력이 있는 경우 법령 기준에 따라 기납부 내역이 반영되므로,
+                사전 상담 시 건축물대장과 고지 이력을 함께 확인해 드립니다.
+              </p>
+            </div>
+            <div class="cost-sub">
+              <h3>주차장 특례 및 구조·방화 보완 사항</h3>
+              <p>
+                특별조치법상 부설주차장 설치 기준 완화 특례 적용 여부를 검토하며,
+                지방건축위원회 심의 과정에서 구조안전이나 방화·피난상 경미한 보완이 필요한 경우
+                최소 비용으로 통과할 수 있는 실무 해법을 제시합니다.
+              </p>
+            </div>
+            <div class="cost-sub">
+              <h3>사전 검토 상담은 무료입니다</h3>
+              <p>
+                양성화가 불가능한 건물을 무리하게 진행하지 않습니다.
+                먼저 지번으로 가능 여부와 예상 총비용을 확인하신 뒤 진행을 결정하세요.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: About Firm -->
+    <section id="about" class="bg-navy">
+      <div class="container firm-box">
+        <div>
+          <div class="sec-kicker">ABOUT US</div>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.3;margin-bottom:16px;">
+            30년 경력 4인의 건축사가 함께하는<br /><span style="color:var(--gold-400);">일오그룹건축사사무소</span>
+          </h2>
+          <p style="color:rgba(255,255,255,0.78);font-size:0.98rem;">
+            건축물의 가치를 안전하게 지키는 일오그룹건축사사무소는 <strong>30년 경력의 4인의 건축사</strong>가 함께합니다.
+            과거 불법건축물 양성화의 수많은 실무 경험과 건축설계·증축·해체·감리 등 다양한 건축 인허가 노하우를 바탕으로,
+            서울·경기·인천은 물론 전국 건축주님의 소중한 재산을 가장 <strong>신속하고 정확하게</strong> 지켜드립니다.
+          </p>
+          <div class="firm-pills">
+            <span class="firm-pill">30년 경력 · 4인의 건축사 협업</span>
+            <span class="firm-pill">과거 양성화 수많은 실무 경험</span>
+            <span class="firm-pill">다양한 건축 인허가 노하우</span>
+            <span class="firm-pill">서울 · 경기 · 인천 · 전국 무료상담</span>
+          </div>
+          <a href="#consult" class="btn btn-gold">임건우 건축사에게 무료 상담 신청</a>
+        </div>
+
+        <div class="channel-cards">
+          <a href="https://m.blog.naver.com/ikw7494" target="_blank" rel="noopener noreferrer" class="channel-link">
+            <div>
+              <strong>일오그룹 공식 네이버 블로그</strong>
+              <span>2026 양성화 법령 · 반려 기준 · 지역별 안내 글 보기</span>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="tel:031-384-8889" class="channel-link">
+            <div>
+              <strong>사무소 대표 전화 · 031-384-8889</strong>
+              <span>서울 · 경기 · 인천 · 지방 무료 사전상담 연결</span>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="tel:010-8190-5789" class="channel-link">
+            <div>
+              <strong>직통 휴대폰 상담 · 010-8190-5789</strong>
+              <span>빠른 현장 사진 전송 및 문자·전화 문의</span>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="https://www.law.go.kr" target="_blank" rel="noopener noreferrer" class="channel-link">
+            <div>
+              <strong>국가법령정보센터 바로가기</strong>
+              <span>특정건축물 정리에 관한 특별조치법 원문 확인</span>
+            </div>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">FAQ</div>
+          <h2>상담 전 자주 묻는 질문</h2>
+          <p>건축주님들께서 가장 많이 문의하시는 핵심 내용을 정리했습니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q1. 건축물대장에 '위반건축물' 표시가 없는데도 양성화 대상이 되나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              네, 가능합니다. 관할 구청에 아직 적발되지 않아 대장에 위반건축물 표기가 없더라도,
+              실제 건물에 허가받지 않은 증축·대수선·용도변경 부분이 있고 2023년 12월 31일 당시 사실상 완공된 주거용 기준을 충족한다면 양성화 대상 여부를 검토할 수 있습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q2. 근린생활시설을 주택으로 사용 중인 '근생빌라'도 신청할 수 있나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              근린생활시설로 허가를 받았으나 2023년 12월 31일 이전부터 사실상 주거용으로 사용해 왔고,
+              전체 주거용 비율(50% 이상)과 세대별·연면적 규모 기준을 충족한다면 특별조치법 적용 대상으로 검토됩니다. 실제 입증 자료와 지자체 기준 확인이 필요합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q3. 과거에 이행강제금을 이미 납부했는데 과태료를 또 내야 하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              특별조치법은 기존 이행강제금 납부 이력을 고려하여 과태료 부과 기준을 달리 적용합니다.
+              이미 납부하신 횟수와 금액에 따라 추가 부담 여부가 달라지므로, 사전 상담 시 납부 이력을 알려주시면 예상 부담금을 함께 안내해 드립니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q4. 건물이 오래되어 주차장 대수가 부족한데 양성화가 가능한가요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              특별조치법에는 양성화 과정에서 부설주차장 설치 기준에 미달하더라도 추가 주차장 설치 의무를 완화해 주는 특례 규정이 포함되어 있습니다.
+              다만 세부 적용은 개별 건축물의 현황과 관할 지자체 심의 기준에 따라 건축사 검토가 필요합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q5. 상담부터 사용승인 완료까지 보통 얼마나 걸리나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              현장 실측 및 설계도서 작성에 통상 2~4주 내외가 소요되며, 지자체 신고 접수 후 지방건축위원회 심의 일정에 따라 30일 이내 사용승인 여부가 결정됩니다.
+              18개월 한시 기간 후반부에는 접수가 몰릴 수 있으므로 초기에 준비하시는 것이 유리합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="toggleFaq(this)">
+              <span>Q6. 서울·경기 외 지방에 있는 건물도 진행할 수 있나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              네, 일오그룹건축사사무소는 서울·경기·인천 수도권은 물론 지방 소재 건축물까지 전국 단위로 무료 사전 상담 및 양성화 검토를 진행하고 있습니다.
+              먼저 건물 주소(지번)를 남겨주시면 신속히 가능 여부를 회신해 드립니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Consultation Form -->
+    <section id="consult" class="bg-stone">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">FREE CONSULTATION</div>
+          <h2>건물 주소를 알려주시면, 양성화 가능 여부를 무료로 안내해 드립니다.</h2>
+          <p>아래 내용을 입력하신 뒤 이메일 바로 보내기 또는 내용 복사(문자 전송)를 눌러 편하게 문의하세요.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>일오그룹건축사사무소 직통 상담</h3>
+            <p>
+              전화, 문자, 이메일 중 편하신 방법으로 건물 주소를 알려주시면
+              임건우 대표 건축사가 특별조치법 해당 여부와 예상 일정을 친절히 안내해 드립니다.
+            </p>
+            <div class="direct-box">
+              <a href="tel:031-384-8889" class="direct-row">
+                <small>사무소 대표 전화 (무료 사전상담)</small>
+                <strong>031-384-8889</strong>
+              </a>
+              <a href="tel:010-8190-5789" class="direct-row">
+                <small>직통 휴대폰 · 문자 상담</small>
+                <strong>010-8190-5789</strong>
+              </a>
+              <a href="mailto:ikw7494@naver.com" class="direct-row">
+                <small>상담 수신 이메일</small>
+                <strong>ikw7494@naver.com</strong>
+              </a>
+              <a href="https://m.blog.naver.com/ikw7494" target="_blank" rel="noopener noreferrer" class="direct-row">
+                <small>공식 네이버 블로그</small>
+                <strong>blog.naver.com/ikw7494 ↗</strong>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form id="consultForm" onsubmit="return sendEmailConsult(event)">
+              <div class="field">
+                <label for="cAddress">건물 주소 (지번 또는 도로명) *</label>
+                <input id="cAddress" type="text" placeholder="예: 경기도 안양시 ○○동 123-4 / 서울 강동구 ○○동" required />
+              </div>
+              <div class="field">
+                <label for="cIssue">위반 추정 내용 (알고 계신 범위만) *</label>
+                <input id="cIssue" type="text" placeholder="예: 옥탑방 증축, 발코니 확장, 근생 주택 사용, 대장 위반 표기 등" required />
+              </div>
+              <div class="field">
+                <label for="cReply">회신받으실 연락처 또는 이메일 *</label>
+                <input id="cReply" type="text" placeholder="예: 010-0000-0000" required />
+              </div>
+              <div class="field">
+                <label for="cMemo">추가 문의사항 (선택)</label>
+                <textarea id="cMemo" rows="3" placeholder="이행강제금 납부 여부, 통화 가능 시간 등을 적어주시면 더 정확히 안내해 드립니다."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-navy">이메일 앱으로 바로 보내기 ↗</button>
+                <button type="button" class="btn btn-outline-dark" onclick="copyConsultText()">상담 내용 복사 (문자·카톡용)</button>
+              </div>
+              <div id="copyFeedback" class="copy-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">일오그룹건축사사무소</div>
+        <div>대표 건축사: 임건우 · 상담 전화: 031-384-8889 / 010-8190-5789 · 이메일: ikw7494@naver.com</div>
+        <div style="margin-top:6px;font-size:0.8rem;opacity:0.75;">
+          본 페이지의 법률 안내는 2026년 6월 공포된 특정건축물 정리에 관한 특별조치법(법률 제21820호)을 기준으로 작성되었으며,
+          개별 건축물의 최종 양성화 가능 여부는 관할 지자체 조례 및 건축사 현장조사 결과에 따라 달라질 수 있습니다.
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#target">대상 확인</a>
+        <a href="#diagnosis">자가진단</a>
+        <a href="#cost">비용 안내</a>
+        <a href="https://m.blog.naver.com/ikw7494" target="_blank" rel="noopener noreferrer">네이버 블로그 ↗</a>
+        <a href="#">맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Bar -->
+  <div class="mobile-bar" aria-label="모바일 빠른 상담">
+    <a href="tel:031-384-8889" class="mb-call">전화 031-384-8889</a>
+    <a href="tel:010-8190-5789" class="mb-cell">휴대폰 상담</a>
+  </div>
+
+  <script>
+    let lastDiagSummary = "";
+
+    function runDiagnosis() {
+      const type = document.getElementById("diagType").value;
+      const date = document.getElementById("diagDate").value;
+      const ratio = document.getElementById("diagRatio").value;
+
+      const badge = document.getElementById("resBadge");
+      const title = document.getElementById("resTitle");
+      const desc = document.getElementById("resDesc");
+
+      const typeLabel = document.getElementById("diagType").selectedOptions[0].text;
+      const dateLabel = document.getElementById("diagDate").selectedOptions[0].text;
+      const ratioLabel = document.getElementById("diagRatio").selectedOptions[0].text;
+      lastDiagSummary = `[30초 자가진단 선택] ${typeLabel} / ${dateLabel} / ${ratioLabel}`;
+
+      badge.className = "res-badge";
+
+      if (date === "after2024") {
+        badge.classList.add("danger");
+        badge.textContent = "특별조치법 제외 가능성 높음";
+        title.textContent = "2024년 이후 위반 부분은 특별법 대상에서 제외됩니다.";
+        desc.textContent = "특정건축물 특별조치법은 2023년 12월 31일 당시 사실상 완공된 건축물을 기준으로 합니다. 다만 일반 건축법상 추인(사후 허가)이나 원상복구 최소화 방안을 건축사와 별도로 검토하실 수 있습니다.";
+      } else if (ratio === "under50") {
+        badge.classList.add("danger");
+        badge.textContent = "주거용 비율 기준 미달 가능";
+        title.textContent = "전체 연면적 중 주거용 비율 50% 이상 요건 확인이 필요합니다.";
+        desc.textContent = "비주거(상가·업무) 면적이 50%를 초과하면 주거용 특정건축물 특별법 적용이 제한될 수 있습니다. 실제 현황 면적 산정 방식에 따라 달라질 수 있으니 도면 검토를 권장합니다.";
+      } else if (type === "over" || date === "unsure" || ratio === "unsure") {
+        badge.classList.add("warn");
+        badge.textContent = "건축사 정밀 검토 필요";
+        title.textContent = "지번·항공사진 및 지자체 조례 확인이 필요한 사례입니다.";
+        desc.textContent = "단독주택 165~330㎡ 구간, 완공 시점 입증, 주거 비율 계산 등은 관할 지자체 조례와 건축물대장·항공사진 확인을 통해 가능 여부를 정확히 판별할 수 있습니다. 무료 사전 상담으로 바로 확인해 보세요.";
+      } else {
+        badge.classList.add("ok");
+        badge.textContent = "양성화 대상 가능성 높음";
+        title.textContent = "2026년 특정건축물 특별조치법 기본 요건을 충족합니다.";
+        desc.textContent = "제외 구역(개발제한구역·도시계획시설 등) 해당 여부와 구조·방화 기준만 통과하면 양성화 진행 가능성이 높습니다. 2026년 12월 17일 시행에 맞춰 지금 지번으로 무료 사전 검토를 받아보세요.";
+      }
+    }
+
+    function applyDiagToForm() {
+      if (lastDiagSummary) {
+        const memo = document.getElementById("cMemo");
+        if (!memo.value.includes("[30초 자가진단")) {
+          memo.value = (memo.value ? memo.value + "\n" : "") + lastDiagSummary;
+        }
+      }
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest(".faq-item");
+      item.classList.toggle("open");
+    }
+
+    function buildConsultBody() {
+      const addr = document.getElementById("cAddress").value.trim() || "(미입력)";
+      const issue = document.getElementById("cIssue").value.trim() || "(미입력)";
+      const reply = document.getElementById("cReply").value.trim() || "(미입력)";
+      const memo = document.getElementById("cMemo").value.trim();
+
+      return [
+        "[일오그룹건축사사무소 위반건축물 양성화 사전 상담 신청]",
+        "- 건물 주소: " + addr,
+        "- 위반 추정 내용: " + issue,
+        "- 회신 연락처: " + reply,
+        memo ? "- 추가 문의: " + memo : ""
+      ].filter(Boolean).join("\n");
+    }
+
+    function sendEmailConsult(e) {
+      e.preventDefault();
+      const subject = encodeURIComponent("[양성화 사전상담] " + document.getElementById("cAddress").value.trim());
+      const body = encodeURIComponent(buildConsultBody());
+      window.location.href = "mailto:ikw7494@naver.com?subject=" + subject + "&body=" + body;
+      document.getElementById("copyFeedback").textContent = "이메일 앱을 열었습니다. 앱이 열리지 않으면 오른쪽 [상담 내용 복사] 버튼을 이용해 주세요.";
+      return false;
+    }
+
+    function copyConsultText() {
+      const text = buildConsultBody();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text);
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      document.getElementById("copyFeedback").textContent = "상담 내용이 복사되었습니다! 문자(010-8190-5789) 또는 이메일(ikw7494@naver.com)에 바로 붙여넣어 보내주세요.";
+    }
+  </script>
+</body>
+</html>
