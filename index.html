@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>위반건축물 양성화 사전 상담 | 일오그룹건축사사무소</title>
-  <meta name="description" content="2026년 12월 17일 시행 특정건축물 정리에 관한 특별조치법(법률 제21820호) 위반·불법건축물 양성화 전문. 건축물의 가치를 안전하게 지키는 일오그룹건축사사무소(임건우 건축사) 무료 사전상담." />
-  <meta property="og:title" content="위반건축물 양성화 사전 상담 | 일오그룹건축사사무소" />
+  <title>불법(위반)건축물 양성화 무료 사전상담 | 일오그룹건축사사무소</title>
+  <meta name="description" content="2026년 12월 17일 시행 특정건축물 정리에 관한 특별조치법(법률 제21820호) 불법(위반)건축물 양성화 전문. 30년 경력 4인의 건축사 일오그룹건축사사무소 무료상담 031.384.8889." />
+  <meta property="og:title" content="불법(위반)건축물 양성화 무료 사전상담 | 일오그룹건축사사무소" />
   <meta property="og:description" content="2026.12.17~2028.06.16 한시 시행. 30초 대상 여부 자가진단부터 현장조사·설계도서·사용승인까지 원스톱 안내." />
   <meta property="og:type" content="website" />
   <style>
@@ -38,6 +38,8 @@
       color: var(--ink-900);
       background: var(--white);
       line-height: 1.68;
+      word-break: keep-all;
+      overflow-wrap: break-word;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -75,77 +77,139 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 70px;
-      gap: 16px;
+      min-height: 76px;
+      padding: 8px 0;
+      gap: 14px;
     }
     .logo {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
+      gap: 11px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      flex-shrink: 0;
     }
     .logo-mark {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      border: 1.5px solid var(--gold-500);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.9);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.78rem;
-      color: var(--gold-400);
-      font-weight: 900;
-      letter-spacing: 0.04em;
+      padding: 4px;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
     }
+    .logo-mark svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .logo-name {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-size: 1.24rem;
+      line-height: 1.2;
+      color: var(--white);
+      white-space: nowrap;
+    }
+    .logo-name .brand-main { font-weight: 900; }
+    .logo-name .brand-sub { font-weight: 800; color: rgba(255, 255, 255, 0.92); }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
       font-size: 0.92rem;
-      color: rgba(255, 255, 255, 0.78);
+      color: rgba(255, 255, 255, 0.82);
     }
     .nav-links a:hover { color: var(--gold-400); }
     .nav-call {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 9px 16px;
+      gap: 8px;
+      padding: 10px 18px;
       border-radius: 999px;
       background: var(--gold-500);
       color: var(--navy-950);
       font-weight: 800;
-      font-size: 0.88rem;
       transition: background 0.18s ease, transform 0.18s ease;
       white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-call .call-label {
+      font-size: 0.86rem;
+      font-weight: 800;
+    }
+    .nav-call .call-num {
+      font-size: 1.08rem;
+      font-weight: 900;
+      letter-spacing: -0.01em;
     }
     .nav-call:hover { background: var(--gold-400); transform: translateY(-1px); }
 
     /* Hero */
     .hero {
       position: relative;
-      background:
-        linear-gradient(92deg, rgba(9, 15, 26, 0.95) 0%, rgba(11, 19, 32, 0.84) 48%, rgba(11, 19, 32, 0.44) 100%),
-        url("assets/hero-arch-bg.jpg") center right / cover no-repeat;
+      background: linear-gradient(135deg, #13243D 0%, #1B3254 52%, #24416B 100%);
       color: var(--white);
-      padding: 96px 0 88px;
+      padding: 76px 0 74px;
       overflow: hidden;
     }
     .hero::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(11, 19, 32, 0.25) 0%, rgba(11, 19, 32, 0.55) 100%);
+      background: radial-gradient(circle at 82% 24%, rgba(221, 183, 101, 0.16), transparent 52%);
       pointer-events: none;
     }
     .hero-inner {
       position: relative;
       z-index: 2;
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
-      gap: 44px;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 38px;
       align-items: center;
+    }
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .hero-photo-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid rgba(221, 183, 101, 0.45);
+      box-shadow: 0 20px 44px rgba(8, 16, 30, 0.32);
+      background: #1B3254;
+    }
+    .hero-photo-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-photo-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 12px 16px;
+      background: linear-gradient(180deg, rgba(11, 19, 32, 0) 0%, rgba(11, 19, 32, 0.78) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.94);
+      font-weight: 700;
+    }
+    .hero-photo-caption span.cap-gold {
+      color: var(--gold-400);
+      font-weight: 800;
     }
     .law-pill {
       display: inline-flex;
@@ -214,23 +278,35 @@
     .hero-metrics {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      gap: 12px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .metric {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 12px 12px;
     }
     .metric strong {
       display: block;
-      font-size: 1.08rem;
+      font-size: 0.98rem;
+      line-height: 1.35;
       color: var(--white);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
-    .metric span { font-size: 0.83rem; color: rgba(255, 255, 255, 0.65); }
+    .metric span {
+      display: block;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.72);
+    }
 
     .hero-card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 20px;
-      padding: 28px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 18px;
+      padding: 22px 24px;
       backdrop-filter: blur(8px);
     }
     .hero-card-title {
@@ -853,7 +929,26 @@
       border: 1px solid rgba(255, 255, 255, 0.12);
     }
     .direct-row small { display: block; font-size: 0.78rem; color: var(--gold-400); font-weight: 700; margin-bottom: 2px; }
-    .direct-row strong { font-size: 1.12rem; letter-spacing: 0.01em; }
+    .consult-highlight {
+      display: inline-block;
+      margin-top: 10px;
+      margin-bottom: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-left: 4px solid var(--gold-500);
+      color: var(--navy-900);
+      font-size: 0.96rem;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+    .direct-row strong.phone-big {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--gold-400);
+      letter-spacing: 0.01em;
+    }
 
     .contact-form {
       background: var(--white);
@@ -913,21 +1008,48 @@
       text-align: center;
       padding: 12px 8px;
       border-radius: 10px;
-      font-weight: 800;
-      font-size: 0.88rem;
+      font-weight: 900;
+      font-size: 0.96rem;
     }
     .mb-call { background: var(--gold-500); color: var(--navy-950); }
-    .mb-cell { background: rgba(255, 255, 255, 0.12); color: var(--white); }
+    .mb-cell { background: rgba(255, 255, 255, 0.14); color: var(--white); }
 
     @media (max-width: 920px) {
       .hero-inner, .grid-3, .grid-5, .req-grid, .exclude-list, .diag-wrap, .process-grid, .docs-grid, .prep-grid, .cost-grid, .firm-box, .contact-grid {
         grid-template-columns: 1fr;
       }
       .nav-links { display: none; }
+      .nav-bar { min-height: 68px; gap: 10px; }
+      .logo { gap: 9px; }
+      .logo-mark { width: 38px; height: 38px; }
+      .logo-name {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1px;
+        line-height: 1.12;
+      }
+      .logo-name .brand-main { font-size: 1.1rem; }
+      .logo-name .brand-sub { font-size: 0.88rem; }
+      .nav-call {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 7px 14px;
+        border-radius: 14px;
+        line-height: 1.18;
+      }
+      .nav-call .call-label { font-size: 0.72rem; }
+      .nav-call .call-num { font-size: 1.02rem; }
+      .law-pill { font-size: 0.78rem; padding: 7px 12px; line-height: 1.45; }
+      .hero h1 { font-size: clamp(1.72rem, 7.2vw, 2.25rem); line-height: 1.3; }
+      .hero-metrics { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .metric { padding: 10px 8px; text-align: center; }
+      .metric strong { font-size: 0.86rem; }
+      .metric span { font-size: 0.73rem; }
       .notice-banner { grid-template-columns: 1fr; }
-      .hero { padding: 58px 0 54px; }
-      section { padding: 60px 0; }
-      .diag-wrap, .contact-form, .contact-info { padding: 24px 20px; }
+      .hero { padding: 44px 0 48px; }
+      section { padding: 56px 0; }
+      .diag-wrap, .contact-form, .contact-info { padding: 24px 18px; }
       .form-actions { grid-template-columns: 1fr; }
       .mobile-bar { display: flex; }
     }
@@ -938,9 +1060,24 @@
 
   <header>
     <div class="container nav-bar">
-      <a href="#" class="logo">
-        <span class="logo-mark">15</span>
-        <span>일오그룹건축사사무소</span>
+      <a href="#" class="logo" aria-label="일오그룹건축사사무소 홈">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- i pillar -->
+            <rect x="11" y="25" width="7" height="31" rx="1" fill="#184776"/>
+            <!-- L building with pitched roof -->
+            <path d="M22 14L27.5 8L46 21V31H39.5V24.2L28 16.2V21.5L22 25.5V14Z" fill="#184776"/>
+            <path d="M22 27.5L28 23.5V49.5H43.5V56H22V27.5Z" fill="#184776"/>
+            <!-- O inner blue arc -->
+            <path d="M43 27.5C36.6 27.5 31.5 32.6 31.5 39C31.5 41.9 32.6 44.5 34.4 46.5H41.5C39.2 44.9 37.8 42.2 37.8 39C37.8 35.8 40.1 33.4 43 33.2V27.5Z" fill="#184776"/>
+            <!-- O terracotta outer semicircle -->
+            <path d="M45 27.5V34.2C48.3 34.9 50.8 37.8 50.8 41.3C50.8 45.2 47.9 48.4 44.2 48.9V55.7C51.6 55.1 57.5 48.9 57.5 41.3C57.5 34.1 52.1 28.2 45 27.5Z" fill="#C95E2C"/>
+          </svg>
+        </span>
+        <span class="logo-name">
+          <span class="brand-main">일오그룹</span>
+          <span class="brand-sub">건축사사무소</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="#target">대상 확인</a>
@@ -950,7 +1087,10 @@
         <a href="#faq">자주 묻는 질문</a>
         <a href="#consult">무료 상담</a>
       </nav>
-      <a href="tel:031-384-8889" class="nav-call">전화 상담 031-384-8889</a>
+      <a href="tel:031-384-8889" class="nav-call">
+        <span class="call-label">무료상담</span>
+        <strong class="call-num">031.384.8889</strong>
+      </a>
     </div>
   </header>
 
@@ -959,8 +1099,8 @@
     <section class="hero">
       <div class="container hero-inner">
         <div>
-          <div class="law-pill">특정건축물 정리에 관한 특별조치법(법률 제21820호) · 2026.12.17 시행</div>
-          <h1><span class="accent">30년 경력, 4인의 건축사</span>가<br />위반건축물 양성화를<br /><span class="accent">신속 · 정확</span>하게 해결합니다.</h1>
+          <div class="law-pill">특정건축물 정리에 관한 특별조치법(법률 제21820호)<br style="display:none;" /> · 2026.12.17 시행</div>
+          <h1><span class="accent">30년 경력, 4인의 건축사</span>가<br />불법(위반)건축물 양성화를<br /><span class="accent">신속 · 정확</span>하게 해결합니다.</h1>
           <p class="hero-sub">
             일오그룹건축사사무소는 <strong>30년 경력의 4인의 건축사</strong>가 함께합니다.
             과거 불법건축물 양성화의 수많은 실무 경험과 다양한 건축 인허가 노하우를 바탕으로,
@@ -972,49 +1112,59 @@
           </div>
           <div class="hero-metrics">
             <div class="metric">
-              <strong>30년 경력 · 4인 건축사</strong>
-              <span>다수 전문가의 정밀 협업 검토</span>
+              <strong>30년 경력<br />4인 건축사</strong>
+              <span>다수 전문가의<br />정밀 협업 검토</span>
             </div>
             <div class="metric">
-              <strong>수많은 양성화 실무 노하우</strong>
-              <span>다양한 건축 인허가 경험 보유</span>
+              <strong>수많은 양성화<br />실무 노하우</strong>
+              <span>다양한 건축<br />인허가 경험 보유</span>
             </div>
             <div class="metric">
-              <strong>신속 · 정확한 원스톱 처리</strong>
-              <span>2026.12.17 시행 · 18개월 한시</span>
+              <strong>신속 · 정확한<br />원스톱 처리</strong>
+              <span>2026.12.17 시행<br />18개월 한시</span>
             </div>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="특별조치법 핵심 요약">
-          <div class="hero-card-title">2026 특별조치법 핵심 요약</div>
-          <ul class="fact-list">
-            <li>
-              <span class="fact-key">근거 법령</span>
-              <span class="fact-val">법률 제21820호 (2026.06.16 공포)</span>
-            </li>
-            <li>
-              <span class="fact-key">신청 기간</span>
-              <span class="fact-val">2026.12.17 ~ 2028.06.16 (18개월)</span>
-            </li>
-            <li>
-              <span class="fact-key">완공 기준</span>
-              <span class="fact-val">2023.12.31 당시 사실상 완공</span>
-            </li>
-            <li>
-              <span class="fact-key">적용 용도</span>
-              <span class="fact-val">연면적 50% 이상 주거용 건축물</span>
-            </li>
-            <li>
-              <span class="fact-key">설계·조사비</span>
-              <span class="fact-val">200만 원 ~ 300만 원 (규모별 협의)</span>
-            </li>
-            <li>
-              <span class="fact-key">직통 상담</span>
-              <span class="fact-val">031-384-8889 / 010-8190-5789</span>
-            </li>
-          </ul>
-        </aside>
+        <div class="hero-right">
+          <div class="hero-photo-card">
+            <img src="assets/hero-building-daylight.jpg" alt="일오그룹건축사사무소 현대 건축물 전경" />
+            <div class="hero-photo-caption">
+              <span>일오그룹건축사사무소</span>
+              <span class="cap-gold">건축물의 가치를 안전하게 지킵니다</span>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="특별조치법 핵심 요약">
+            <div class="hero-card-title">2026 특별조치법 핵심 요약</div>
+            <ul class="fact-list">
+              <li>
+                <span class="fact-key">근거 법령</span>
+                <span class="fact-val">법률 제21820호 (2026.06.16 공포)</span>
+              </li>
+              <li>
+                <span class="fact-key">신청 기간</span>
+                <span class="fact-val">2026.12.17 ~ 2028.06.16 (18개월)</span>
+              </li>
+              <li>
+                <span class="fact-key">완공 기준</span>
+                <span class="fact-val">2023.12.31 당시 사실상 완공</span>
+              </li>
+              <li>
+                <span class="fact-key">적용 용도</span>
+                <span class="fact-val">연면적 50% 이상 주거용 건축물</span>
+              </li>
+              <li>
+                <span class="fact-key">설계·조사비</span>
+                <span class="fact-val">200만 원 ~ 300만 원 (규모별 협의)</span>
+              </li>
+              <li>
+                <span class="fact-key">무료상담</span>
+                <span class="fact-val" style="color:var(--gold-400);font-size:1.05rem;">031.384.8889 / 010.8190.5789</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -1399,14 +1549,14 @@
           </a>
           <a href="tel:031-384-8889" class="channel-link">
             <div>
-              <strong>사무소 대표 전화 · 031-384-8889</strong>
+              <strong>무료상담 대표전화 · 031.384.8889</strong>
               <span>서울 · 경기 · 인천 · 지방 무료 사전상담 연결</span>
             </div>
             <span class="arrow">↗</span>
           </a>
           <a href="tel:010-8190-5789" class="channel-link">
             <div>
-              <strong>직통 휴대폰 상담 · 010-8190-5789</strong>
+              <strong>직통 휴대폰 상담 · 010.8190.5789</strong>
               <span>빠른 현장 사진 전송 및 문자·전화 문의</span>
             </div>
             <span class="arrow">↗</span>
@@ -1507,29 +1657,37 @@
         <div class="sec-head">
           <div class="sec-kicker">FREE CONSULTATION</div>
           <h2>건물 주소를 알려주시면, 양성화 가능 여부를 무료로 안내해 드립니다.</h2>
+          <div class="consult-highlight">
+            자료가 모두 준비되지 않아도 상담 가능합니다.<br />
+            알고 계신 위반 내용을 알려주시면 검토 후 안내해 드립니다.
+          </div>
           <p>아래 내용을 입력하신 뒤 이메일 바로 보내기 또는 내용 복사(문자 전송)를 눌러 편하게 문의하세요.</p>
         </div>
 
         <div class="contact-grid">
           <div class="contact-info">
-            <h3>일오그룹건축사사무소 직통 상담</h3>
+            <h3>일오그룹건축사사무소 무료 직통 상담</h3>
             <p>
               전화, 문자, 이메일 중 편하신 방법으로 건물 주소를 알려주시면
               임건우 대표 건축사가 특별조치법 해당 여부와 예상 일정을 친절히 안내해 드립니다.
             </p>
             <div class="direct-box">
               <a href="tel:031-384-8889" class="direct-row">
-                <small>사무소 대표 전화 (무료 사전상담)</small>
-                <strong>031-384-8889</strong>
+                <small>무료상담 대표전화</small>
+                <strong class="phone-big">031.384.8889</strong>
               </a>
               <a href="tel:010-8190-5789" class="direct-row">
                 <small>직통 휴대폰 · 문자 상담</small>
-                <strong>010-8190-5789</strong>
+                <strong>010.8190.5789</strong>
               </a>
               <a href="mailto:ikw7494@naver.com" class="direct-row">
                 <small>상담 수신 이메일</small>
                 <strong>ikw7494@naver.com</strong>
               </a>
+              <div class="direct-row">
+                <small>사무소 오시는 길</small>
+                <strong style="font-size:0.98rem;">경기도 화성시 병점구 경기대로 1014, 405호</strong>
+              </div>
               <a href="https://m.blog.naver.com/ikw7494" target="_blank" rel="noopener noreferrer" class="direct-row">
                 <small>공식 네이버 블로그</small>
                 <strong>blog.naver.com/ikw7494 ↗</strong>
@@ -1541,7 +1699,7 @@
             <form id="consultForm" onsubmit="return sendEmailConsult(event)">
               <div class="field">
                 <label for="cAddress">건물 주소 (지번 또는 도로명) *</label>
-                <input id="cAddress" type="text" placeholder="예: 경기도 안양시 ○○동 123-4 / 서울 강동구 ○○동" required />
+                <input id="cAddress" type="text" placeholder="예: 서울 관악구 ○○동 / 경기도 부천시 ○○동" required />
               </div>
               <div class="field">
                 <label for="cIssue">위반 추정 내용 (알고 계신 범위만) *</label>
@@ -1571,8 +1729,9 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <div class="footer-brand">일오그룹건축사사무소</div>
-        <div>대표 건축사: 임건우 · 상담 전화: 031-384-8889 / 010-8190-5789 · 이메일: ikw7494@naver.com</div>
+        <div class="footer-brand" style="font-size:1.12rem;">일오그룹건축사사무소</div>
+        <div>경기도 화성시 병점구 경기대로 1014, 405호</div>
+        <div>대표 건축사: 임건우 · 무료상담: <strong style="color:#DDB765;font-size:0.98rem;">031.384.8889</strong> / 010.8190.5789 · 이메일: ikw7494@naver.com</div>
         <div style="margin-top:6px;font-size:0.8rem;opacity:0.75;">
           본 페이지의 법률 안내는 2026년 6월 공포된 특정건축물 정리에 관한 특별조치법(법률 제21820호)을 기준으로 작성되었으며,
           개별 건축물의 최종 양성화 가능 여부는 관할 지자체 조례 및 건축사 현장조사 결과에 따라 달라질 수 있습니다.
@@ -1590,7 +1749,7 @@
 
   <!-- Mobile Fixed Bottom Bar -->
   <div class="mobile-bar" aria-label="모바일 빠른 상담">
-    <a href="tel:031-384-8889" class="mb-call">전화 031-384-8889</a>
+    <a href="tel:031-384-8889" class="mb-call">무료상담 031.384.8889</a>
     <a href="tel:010-8190-5789" class="mb-cell">휴대폰 상담</a>
   </div>
 
