@@ -176,19 +176,18 @@
     .hero-right {
       display: flex;
       flex-direction: column;
-      gap: 16px;
     }
     .hero-photo-card {
       position: relative;
-      border-radius: 18px;
+      border-radius: 20px;
       overflow: hidden;
-      border: 1.5px solid rgba(221, 183, 101, 0.45);
-      box-shadow: 0 20px 44px rgba(8, 16, 30, 0.32);
+      border: 2px solid rgba(221, 183, 101, 0.55);
+      box-shadow: 0 24px 54px rgba(8, 16, 30, 0.38);
       background: #1B3254;
     }
     .hero-photo-card img {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
     }
@@ -197,20 +196,85 @@
       left: 0;
       right: 0;
       bottom: 0;
-      padding: 12px 16px;
-      background: linear-gradient(180deg, rgba(11, 19, 32, 0) 0%, rgba(11, 19, 32, 0.78) 100%);
+      padding: 18px 20px 16px;
+      background: linear-gradient(180deg, rgba(11, 19, 32, 0) 0%, rgba(11, 19, 32, 0.84) 100%);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.94);
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.96);
       font-weight: 700;
     }
     .hero-photo-caption span.cap-gold {
       color: var(--gold-400);
       font-weight: 800;
     }
+
+    /* Law Summary Strip (Moved neatly below Hero per client request) */
+    .law-strip {
+      background: var(--stone-50);
+      border-bottom: 1px solid var(--stone-200);
+      padding: 36px 0;
+    }
+    .law-strip-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .law-strip-title {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--navy-900);
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .law-strip-badge {
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+    }
+    .law-strip-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+    .law-stat {
+      background: var(--white);
+      border: 1px solid var(--stone-200);
+      border-radius: 14px;
+      padding: 15px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .law-stat .ls-key {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-400);
+      margin-bottom: 5px;
+    }
+    .law-stat .ls-val {
+      display: block;
+      font-size: 0.91rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.38;
+    }
+    .law-stat.ls-call {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+    }
+    .law-stat.ls-call .ls-key { color: rgba(255, 255, 255, 0.7); }
+    .law-stat.ls-call .ls-val { color: var(--gold-400); font-size: 1.02rem; font-weight: 900; }
     .law-pill {
       display: inline-flex;
       align-items: center;
@@ -1018,6 +1082,8 @@
       .hero-inner, .grid-3, .grid-5, .req-grid, .exclude-list, .diag-wrap, .process-grid, .docs-grid, .prep-grid, .cost-grid, .firm-box, .contact-grid {
         grid-template-columns: 1fr;
       }
+      .law-strip-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .law-strip { padding: 26px 0; }
       .nav-links { display: none; }
       .nav-bar { min-height: 68px; gap: 10px; }
       .logo { gap: 9px; }
@@ -1134,36 +1200,44 @@
               <span class="cap-gold">건축물의 가치를 안전하게 지킵니다</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <aside class="hero-card" aria-label="특별조치법 핵심 요약">
-            <div class="hero-card-title">2026 특별조치법 핵심 요약</div>
-            <ul class="fact-list">
-              <li>
-                <span class="fact-key">근거 법령</span>
-                <span class="fact-val">법률 제21820호 (2026.06.16 공포)</span>
-              </li>
-              <li>
-                <span class="fact-key">신청 기간</span>
-                <span class="fact-val">2026.12.17 ~ 2028.06.16 (18개월)</span>
-              </li>
-              <li>
-                <span class="fact-key">완공 기준</span>
-                <span class="fact-val">2023.12.31 당시 사실상 완공</span>
-              </li>
-              <li>
-                <span class="fact-key">적용 용도</span>
-                <span class="fact-val">연면적 50% 이상 주거용 건축물</span>
-              </li>
-              <li>
-                <span class="fact-key">설계·조사비</span>
-                <span class="fact-val">200만 원 ~ 300만 원 (규모별 협의)</span>
-              </li>
-              <li>
-                <span class="fact-key">무료상담</span>
-                <span class="fact-val" style="color:var(--gold-400);font-size:1.05rem;">031.384.8889 / 010.8190.5789</span>
-              </li>
-            </ul>
-          </aside>
+    <!-- 2026 Special Act Summary Strip (Moved cleanly below Hero) -->
+    <section class="law-strip" aria-label="2026 특별조치법 핵심 요약">
+      <div class="container">
+        <div class="law-strip-head">
+          <div class="law-strip-title">
+            <span class="law-strip-badge">핵심 요약</span>
+            <span>2026 특정건축물 특별조치법 한눈에 보기</span>
+          </div>
+        </div>
+        <div class="law-strip-grid">
+          <div class="law-stat">
+            <span class="ls-key">근거 법령</span>
+            <span class="ls-val">법률 제21820호<br />(2026.06.16 공포)</span>
+          </div>
+          <div class="law-stat">
+            <span class="ls-key">신청 기간</span>
+            <span class="ls-val">2026.12.17 ~<br />2028.06.16 (18개월)</span>
+          </div>
+          <div class="law-stat">
+            <span class="ls-key">완공 기준</span>
+            <span class="ls-val">2023.12.31 당시<br />사실상 완공</span>
+          </div>
+          <div class="law-stat">
+            <span class="ls-key">적용 용도</span>
+            <span class="ls-val">연면적 50% 이상<br />주거용 건축물</span>
+          </div>
+          <div class="law-stat">
+            <span class="ls-key">설계·조사비</span>
+            <span class="ls-val">200만 ~ 300만 원<br />(규모별 협의)</span>
+          </div>
+          <a href="tel:031-384-8889" class="law-stat ls-call">
+            <span class="ls-key">무료상담 대표전화</span>
+            <span class="ls-val">031.384.8889<br /><small style="font-size:0.78rem;color:rgba(255,255,255,0.8);font-weight:700;">010.8190.5789</small></span>
+          </a>
         </div>
       </div>
     </section>
@@ -1659,7 +1733,7 @@
           <h2>건물 주소를 알려주시면, 양성화 가능 여부를 무료로 안내해 드립니다.</h2>
           <div class="consult-highlight">
             자료가 모두 준비되지 않아도 상담 가능합니다.<br />
-            알고 계신 위반 내용을 알려주시면 검토 후 안내해 드립니다.
+            주소와 알고 계신 위반 내용을 알려주시면 검토 후 안내해 드리겠습니다.
           </div>
           <p>아래 내용을 입력하신 뒤 이메일 바로 보내기 또는 내용 복사(문자 전송)를 눌러 편하게 문의하세요.</p>
         </div>
