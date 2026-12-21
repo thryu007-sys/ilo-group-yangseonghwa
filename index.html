@@ -8,6 +8,11 @@
   <meta property="og:title" content="불법(위반)건축물 양성화 무료 사전상담 | 일오그룹건축사사무소" />
   <meta property="og:description" content="2026.12.17~2028.06.16 한시 시행. 30초 대상 여부 자가진단부터 현장조사·설계도서·사용승인까지 원스톱 안내." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ilogroup.kr/" />
+  <meta property="og:image" content="https://ilogroup.kr/assets/hero-building-daylight.jpg" />
+  <meta property="og:image:alt" content="일오그룹건축사사무소 불법(위반)건축물 양성화 전문 상담" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://ilogroup.kr/" />
   <style>
     :root {
       --navy-950: #0B1320;
@@ -1054,6 +1059,54 @@
       color: var(--ok);
       min-height: 22px;
     }
+    .consent-box {
+      margin: 14px 0 16px;
+      padding: 13px 14px;
+      border-radius: 11px;
+      background: var(--stone-50);
+      border: 1px solid var(--stone-200);
+      font-size: 0.86rem;
+    }
+    .consent-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .consent-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: var(--ink-900);
+      cursor: pointer;
+    }
+    .consent-check input {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--navy-900);
+      cursor: pointer;
+    }
+    .consent-toggle {
+      background: none;
+      border: none;
+      color: var(--ink-600);
+      font-size: 0.8rem;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .consent-detail {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--stone-200);
+      font-size: 0.79rem;
+      color: var(--ink-600);
+      line-height: 1.55;
+    }
+    .consent-detail.open { display: block; }
 
     /* Footer */
     footer {
@@ -1816,8 +1869,24 @@
                 <textarea id="cMemo" rows="3" placeholder="이행강제금 납부 여부, 통화 가능 시간 등을 적어주시면 더 정확히 안내해 드립니다."></textarea>
               </div>
 
+              <div class="consent-box">
+                <div class="consent-row">
+                  <label class="consent-check" for="cConsent">
+                    <input id="cConsent" type="checkbox" required />
+                    <span>[필수] 개인정보 수집 및 이용에 동의합니다.</span>
+                  </label>
+                  <button type="button" class="consent-toggle" onclick="toggleConsentDetail()">내용 보기</button>
+                </div>
+                <div id="consentDetail" class="consent-detail">
+                  · 수집 항목: 건물 주소, 위반 추정 내용, 회신 연락처(전화/이메일), 추가 문의사항<br />
+                  · 이용 목적: 위반건축물 양성화 무료 사전상담 검토 및 결과 회신<br />
+                  · 보유 기간: 상담 완료 후 1년 (관계 법령에 따른 보존 의무 제외)<br />
+                  · 동의 거부 시 온라인 접수 이용이 제한될 수 있으며, 대표전화(031.384.8889)로 상담 가능합니다.
+                </div>
+              </div>
+
               <div class="form-actions">
-                <button type="submit" class="btn btn-navy">이메일 앱으로 바로 보내기 ↗</button>
+                <button type="submit" id="cSubmitBtn" class="btn btn-navy">무료 사전상담 바로 신청하기 →</button>
                 <button type="button" class="btn btn-outline-dark" onclick="copyConsultText()">상담 내용 복사 (문자·카톡용)</button>
               </div>
               <div id="copyFeedback" class="copy-feedback" aria-live="polite"></div>
@@ -1927,12 +1996,63 @@
       ].filter(Boolean).join("\n");
     }
 
-    function sendEmailConsult(e) {
+    const CONSULT_WEBHOOK_URL = "";
+
+    function toggleConsentDetail() {
+      document.getElementById("consentDetail").classList.toggle("open");
+    }
+
+    async function sendEmailConsult(e) {
       e.preventDefault();
-      const subject = encodeURIComponent("[양성화 사전상담] " + document.getElementById("cAddress").value.trim());
+      const addr = document.getElementById("cAddress").value.trim();
+      const issue = document.getElementById("cIssue").value.trim();
+      const reply = document.getElementById("cReply").value.trim();
+      const memo = document.getElementById("cMemo").value.trim();
+      const consent = document.getElementById("cConsent").checked;
+      const fb = document.getElementById("copyFeedback");
+      const btn = document.getElementById("cSubmitBtn");
+
+      if (!consent) {
+        fb.style.color = "#B43232";
+        fb.textContent = "개인정보 수집 및 이용에 동의해 주세요.";
+        return false;
+      }
+
+      if (CONSULT_WEBHOOK_URL) {
+        btn.disabled = true;
+        btn.textContent = "접수 중입니다...";
+        try {
+          await fetch(CONSULT_WEBHOOK_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({
+              address: addr,
+              issue: issue,
+              reply: reply,
+              memo: memo,
+              diag: lastDiagSummary || "",
+              submittedAt: new Date().toISOString()
+            })
+          });
+          fb.style.color = "#157A54";
+          fb.textContent = "무료 사전상담 신청이 정상 접수되었습니다! 임건우 건축사가 확인 후 신속히 연락드리겠습니다.";
+          document.getElementById("consultForm").reset();
+        } catch (err) {
+          fb.style.color = "#B43232";
+          fb.textContent = "일시적 오류가 발생했습니다. 오른쪽 [상담 내용 복사] 또는 031-384-8889로 문의해 주세요.";
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "무료 사전상담 바로 신청하기 →";
+        }
+        return false;
+      }
+
+      const subject = encodeURIComponent("[양성화 사전상담] " + addr);
       const body = encodeURIComponent(buildConsultBody());
       window.location.href = "mailto:ikw7494@naver.com?subject=" + subject + "&body=" + body;
-      document.getElementById("copyFeedback").textContent = "이메일 앱을 열었습니다. 앱이 열리지 않으면 오른쪽 [상담 내용 복사] 버튼을 이용해 주세요.";
+      fb.style.color = "#157A54";
+      fb.textContent = "이메일 앱을 열었습니다. 앱이 열리지 않으면 오른쪽 [상담 내용 복사] 버튼을 이용해 주세요.";
       return false;
     }
 
