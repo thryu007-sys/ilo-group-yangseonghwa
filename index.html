@@ -13,6 +13,9 @@
   <meta property="og:image:alt" content="일오그룹건축사사무소 불법(위반)건축물 양성화 전문 상담" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://ilogroup.kr/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <style>
     :root {
       --navy-950: #0B1320;
@@ -2071,5 +2074,47 @@
       document.getElementById("copyFeedback").textContent = "상담 내용이 복사되었습니다! 문자(010-8190-5789) 또는 이메일(ikw7494@naver.com)에 바로 붙여넣어 보내주세요.";
     }
   </script>
+  <style>
+    .mobile-sticky-cta {
+      display: none;
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 74px; }
+      .mobile-sticky-cta {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        background: rgba(11, 19, 32, 0.97);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid rgba(197, 155, 67, 0.35);
+        padding: 10px 12px;
+        gap: 8px;
+      }
+      .mobile-sticky-cta a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 10px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+      .mobile-sticky-cta .cta-call {
+        background: #FFFFFF;
+        color: #0B1320;
+      }
+      .mobile-sticky-cta .cta-apply {
+        background: linear-gradient(135deg, #C59B43, #DDB765);
+        color: #0B1320;
+      }
+    }
+  </style>
+  <div class="mobile-sticky-cta" aria-label="빠른 무료 상담">
+    <a class="cta-call" href="tel:0313848889">📞 전화상담 031-384-8889</a>
+    <a class="cta-apply" href="#consult">📋 30초 무료 검토신청</a>
+  </div>
 </body>
 </html>
